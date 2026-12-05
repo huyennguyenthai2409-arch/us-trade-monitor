@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T01:08:52.359059+00:00",
-  "last_run_date": "2026-12-04",
-  "last_run_at": "2026-12-04T01:08:51.936027+00:00",
-  "total_events": 11100,
-  "shown_default": 1226,
+  "generated_at": "2026-12-05T01:07:35.213516+00:00",
+  "last_run_date": "2026-12-05",
+  "last_run_at": "2026-12-05T01:07:34.793523+00:00",
+  "total_events": 11207,
+  "shown_default": 1227,
   "high_count": 240,
   "medium_count": 360,
-  "low_count": 626,
+  "low_count": 627,
   "direct_vn_count": 211,
   "date_range": {
     "min": "2025-01-02",
-    "max": "2026-12-07"
+    "max": "2026-12-09"
   },
   "facets": {
     "legal_basis": [
@@ -289,7 +289,7 @@
     },
     {
       "sector": "Chemicals",
-      "count": 59
+      "count": 60
     },
     {
       "sector": "Seafood",
@@ -784,6 +784,11 @@
       "week_start": "2026-11-30",
       "count": 27,
       "high_count": 1
+    },
+    {
+      "week_start": "2026-12-07",
+      "count": 1,
+      "high_count": 0
     }
   ]
 }
