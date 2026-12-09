@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T01:08:27.158205+00:00",
-  "last_run_date": "2026-12-08",
-  "last_run_at": "2026-12-08T01:08:26.790541+00:00",
-  "total_events": 11306,
-  "shown_default": 1229,
+  "generated_at": "2026-12-09T01:08:07.621863+00:00",
+  "last_run_date": "2026-12-09",
+  "last_run_at": "2026-12-09T01:08:07.223970+00:00",
+  "total_events": 11416,
+  "shown_default": 1230,
   "high_count": 240,
   "medium_count": 360,
-  "low_count": 629,
+  "low_count": 630,
   "direct_vn_count": 211,
   "date_range": {
     "min": "2025-01-02",
-    "max": "2026-12-09"
+    "max": "2026-12-10"
   },
   "facets": {
     "legal_basis": [
@@ -787,7 +787,7 @@
     },
     {
       "week_start": "2026-12-07",
-      "count": 3,
+      "count": 4,
       "high_count": 0
     }
   ]
