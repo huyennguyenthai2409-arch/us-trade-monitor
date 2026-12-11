@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T01:07:38.688499+00:00",
-  "last_run_date": "2026-12-10",
-  "last_run_at": "2026-12-10T01:07:38.275739+00:00",
-  "total_events": 11548,
-  "shown_default": 1237,
-  "high_count": 240,
+  "generated_at": "2026-12-11T01:07:41.837490+00:00",
+  "last_run_date": "2026-12-11",
+  "last_run_at": "2026-12-11T01:07:41.347153+00:00",
+  "total_events": 11665,
+  "shown_default": 1241,
+  "high_count": 241,
   "medium_count": 360,
-  "low_count": 637,
-  "direct_vn_count": 212,
+  "low_count": 640,
+  "direct_vn_count": 213,
   "date_range": {
     "min": "2025-01-02",
-    "max": "2026-12-11"
+    "max": "2026-12-14"
   },
   "facets": {
     "legal_basis": [
@@ -105,7 +105,7 @@
     {
       "key": "AD_CVD",
       "label": "AD/CVD",
-      "count": 208
+      "count": 209
     },
     {
       "key": "(unspecified)",
@@ -273,7 +273,7 @@
   "top_sectors": [
     {
       "sector": "Steel",
-      "count": 557
+      "count": 559
     },
     {
       "sector": "Aluminum",
@@ -787,8 +787,8 @@
     },
     {
       "week_start": "2026-12-07",
-      "count": 11,
-      "high_count": 0
+      "count": 15,
+      "high_count": 1
     }
   ]
 }
