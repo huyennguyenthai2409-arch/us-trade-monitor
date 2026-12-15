@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T01:07:38.167473+00:00",
-  "last_run_date": "2026-12-14",
-  "last_run_at": "2026-12-14T01:07:37.719406+00:00",
-  "total_events": 11788,
-  "shown_default": 1248,
+  "generated_at": "2026-12-15T01:07:43.577735+00:00",
+  "last_run_date": "2026-12-15",
+  "last_run_at": "2026-12-15T01:07:42.967106+00:00",
+  "total_events": 11911,
+  "shown_default": 1252,
   "high_count": 241,
   "medium_count": 360,
-  "low_count": 647,
+  "low_count": 651,
   "direct_vn_count": 213,
   "date_range": {
     "min": "2025-01-02",
@@ -273,11 +273,11 @@
   "top_sectors": [
     {
       "sector": "Steel",
-      "count": 563
+      "count": 565
     },
     {
       "sector": "Aluminum",
-      "count": 131
+      "count": 132
     },
     {
       "sector": "Wood / Furniture",
@@ -792,7 +792,7 @@
     },
     {
       "week_start": "2026-12-14",
-      "count": 7,
+      "count": 11,
       "high_count": 0
     }
   ]
