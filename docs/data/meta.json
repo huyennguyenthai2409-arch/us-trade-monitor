@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T01:07:43.577735+00:00",
-  "last_run_date": "2026-12-15",
-  "last_run_at": "2026-12-15T01:07:42.967106+00:00",
-  "total_events": 11911,
-  "shown_default": 1252,
-  "high_count": 241,
-  "medium_count": 360,
-  "low_count": 651,
-  "direct_vn_count": 213,
+  "generated_at": "2026-12-17T01:08:01.728675+00:00",
+  "last_run_date": "2026-12-17",
+  "last_run_at": "2026-12-17T01:08:01.002011+00:00",
+  "total_events": 12032,
+  "shown_default": 1256,
+  "high_count": 243,
+  "medium_count": 361,
+  "low_count": 652,
+  "direct_vn_count": 215,
   "date_range": {
     "min": "2025-01-02",
-    "max": "2026-12-16"
+    "max": "2026-12-17"
   },
   "facets": {
     "legal_basis": [
@@ -105,7 +105,7 @@
     {
       "key": "AD_CVD",
       "label": "AD/CVD",
-      "count": 209
+      "count": 211
     },
     {
       "key": "(unspecified)",
@@ -273,15 +273,15 @@
   "top_sectors": [
     {
       "sector": "Steel",
-      "count": 565
+      "count": 566
     },
     {
       "sector": "Aluminum",
-      "count": 132
+      "count": 133
     },
     {
       "sector": "Wood / Furniture",
-      "count": 96
+      "count": 97
     },
     {
       "sector": "Solar",
@@ -792,8 +792,8 @@
     },
     {
       "week_start": "2026-12-14",
-      "count": 11,
-      "high_count": 0
+      "count": 15,
+      "high_count": 2
     }
   ]
 }
