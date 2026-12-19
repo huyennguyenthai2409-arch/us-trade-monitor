@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T01:07:39.173885+00:00",
-  "last_run_date": "2026-12-18",
-  "last_run_at": "2026-12-18T01:07:38.562450+00:00",
-  "total_events": 12139,
-  "shown_default": 1262,
+  "generated_at": "2026-12-19T01:07:38.381437+00:00",
+  "last_run_date": "2026-12-19",
+  "last_run_at": "2026-12-19T01:07:37.846413+00:00",
+  "total_events": 12255,
+  "shown_default": 1267,
   "high_count": 243,
   "medium_count": 361,
-  "low_count": 658,
+  "low_count": 663,
   "direct_vn_count": 215,
   "date_range": {
     "min": "2025-01-02",
-    "max": "2026-12-21"
+    "max": "2026-12-22"
   },
   "facets": {
     "legal_basis": [
@@ -273,7 +273,7 @@
   "top_sectors": [
     {
       "sector": "Steel",
-      "count": 570
+      "count": 571
     },
     {
       "sector": "Aluminum",
@@ -281,7 +281,7 @@
     },
     {
       "sector": "Wood / Furniture",
-      "count": 97
+      "count": 98
     },
     {
       "sector": "Solar",
@@ -293,7 +293,7 @@
     },
     {
       "sector": "Seafood",
-      "count": 45
+      "count": 46
     },
     {
       "sector": "Semiconductors",
@@ -794,6 +794,11 @@
       "week_start": "2026-12-14",
       "count": 21,
       "high_count": 2
+    },
+    {
+      "week_start": "2026-12-21",
+      "count": 5,
+      "high_count": 0
     }
   ]
 }
