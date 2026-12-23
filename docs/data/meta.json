@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T01:07:33.798295+00:00",
-  "last_run_date": "2026-12-22",
-  "last_run_at": "2026-12-22T01:07:33.369987+00:00",
-  "total_events": 12369,
-  "shown_default": 1270,
-  "high_count": 243,
+  "generated_at": "2026-12-23T01:07:55.388386+00:00",
+  "last_run_date": "2026-12-23",
+  "last_run_at": "2026-12-23T01:07:54.487677+00:00",
+  "total_events": 12511,
+  "shown_default": 1279,
+  "high_count": 245,
   "medium_count": 361,
-  "low_count": 666,
-  "direct_vn_count": 216,
+  "low_count": 673,
+  "direct_vn_count": 218,
   "date_range": {
     "min": "2025-01-02",
-    "max": "2026-12-23"
+    "max": "2026-12-28"
   },
   "facets": {
     "legal_basis": [
@@ -64,6 +64,7 @@
       "EV / Automotive",
       "Electronics",
       "Fertilizer",
+      "Footwear",
       "Fruit / Durian",
       "Machinery",
       "Pharmaceuticals",
@@ -105,7 +106,7 @@
     {
       "key": "AD_CVD",
       "label": "AD/CVD",
-      "count": 211
+      "count": 213
     },
     {
       "key": "(unspecified)",
@@ -273,7 +274,7 @@
   "top_sectors": [
     {
       "sector": "Steel",
-      "count": 571
+      "count": 574
     },
     {
       "sector": "Aluminum",
@@ -289,11 +290,11 @@
     },
     {
       "sector": "Chemicals",
-      "count": 61
+      "count": 63
     },
     {
       "sector": "Seafood",
-      "count": 46
+      "count": 48
     },
     {
       "sector": "Semiconductors",
@@ -797,8 +798,8 @@
     },
     {
       "week_start": "2026-12-21",
-      "count": 8,
-      "high_count": 0
+      "count": 17,
+      "high_count": 2
     }
   ]
 }
